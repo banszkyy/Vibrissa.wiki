@@ -67,3 +67,22 @@ while (condition) {
   // ...
 };
 ```
+
+# Functions
+
+You can define a function as follows:
+```
+int Add(int a, int b) {
+  return a + b;
+}
+```
+This will return the sum of `a` and `b` parameters.
+If the function will not return anything, use the `void` keyword as a type.
+
+## Calling functions
+
+You can call a function as follows:
+```
+int sum = Add(33, 52);
+```
+If you do not assign the return value to anything or use it in another expression, it is discarded.
