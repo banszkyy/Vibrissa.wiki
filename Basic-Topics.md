@@ -9,6 +9,9 @@ You can also use `/*` and `*/` to add a multiline comment.
 - `byte` 8-bit unsigned integer
 - `char` 16-bit unsigned integer
 
+## Booleans
+There is no boolean type defined explicitly. Any zero value is interpreted as false, everything else is true.
+
 # Variables
 
 You can specify a local or global variable as follows:
