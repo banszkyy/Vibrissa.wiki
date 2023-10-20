@@ -3,6 +3,12 @@ Anything between `//` and the end of the line is considered a comment and will n
 
 You can also use `/*` and `*/` to add a multiline comment.
 
+# Built-in Types
+- `int` 32-bit signed integer number
+- `float` 32-bit floating point number
+- `byte` 8-bit unsigned integer
+- `char` 16-bit unsigned integer
+
 # Variables
 
 You can specify a local or global variable as follows:
