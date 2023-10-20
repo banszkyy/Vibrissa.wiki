@@ -88,6 +88,16 @@ int Add(int a, int b) {
 This will return the sum of `a` and `b` parameters.
 If the function will not return anything, use the `void` keyword as a type.
 
+If you don't return any value, the default will be returned.
+```
+int Booleanish(int condition) {
+  if (condition) {
+    return 1;
+  };
+}
+```
+This function will return `1` if `condition` is not zero, else its returns `0`;
+
 ## Calling functions
 
 You can call a function as follows:
