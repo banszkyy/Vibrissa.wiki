@@ -12,4 +12,4 @@ The `using` statement loads another file and imports all the data structures and
 
 To print something to the console, call the `PrintLine` function wich is defined in the "System.bbc" that imported before.
 
-To run the code, you have to execute the downloaded .exe program with the source code path argument.
+To run the code, you have to execute the downloaded .exe program with the source code path as an argument.
