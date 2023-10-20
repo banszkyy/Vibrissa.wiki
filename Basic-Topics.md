@@ -36,7 +36,7 @@ if (condition) {
   // ...
 };
 ```
-As you can see, **you need to put a ';' after the statement**.
+As you can see, **you have to put a ';' after the statement**.
 
 ```
 if (condition) {
@@ -59,7 +59,7 @@ for (int iterator; iterator < length; iterator++) {
   // ...
 };
 ```
-Three statements must be specified after the `for` keyword: variable declaration, any statement with a value, any statement.
+Three statements must be specified after the `for` keyword: variable declaration (executed once before the loop), any statement with a value (executed every time before the loop) and any statement (executed every time after the loop).
 
 ### While loop
 ```
