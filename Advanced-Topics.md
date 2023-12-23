@@ -48,7 +48,7 @@ struct Point
 And construct it like this:
 ```
 Point point = new Point;
-point.x = 37;
+point.x = 37; // Set the "x" field to 37
 point.y = 81;
 ```
 
@@ -57,3 +57,28 @@ In the following example, the variable `point` will be initialized with the stru
 ```
 Point point;
 ```
+
+## Classes
+You can define a class as follows:
+```
+class Man
+{
+  int Age;
+  int Height;
+}
+```
+
+And construct it like this:
+```
+Man man = new Man;
+man.Age = 25;
+man.Height: 170;
+```
+
+Classes are live on the HEAP, so if you don't make a new class instance explicitly, the variable will be zero.
+```
+Man man;
+```
+
+If you try to access a field of a class instance that not initialized, a runtime exception will be thrown (expect when you specify the `--no-nullcheck`).
+
