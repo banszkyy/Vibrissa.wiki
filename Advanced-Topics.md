@@ -34,3 +34,26 @@ So in the example, the `sum` variable will be initialized with `59` and no addit
 
 ⚠ **NOTE:** Please don't write complex macros because I don't think they works perfectly. Thank you.
 
+## Structs
+
+You can define a struct as follows:
+```
+struct Point
+{
+  int x;
+  int y;
+}
+```
+
+And construct it like this:
+```
+Point point = new Point;
+point.x = 37;
+point.y = 81;
+```
+
+Structs are live on the stack, so you don't have to explicitly make a new struct.
+In the following example, the variable `point` will be initialized with the struct's default value (both `x` and `y` will be `0`)
+```
+Point point;
+```
