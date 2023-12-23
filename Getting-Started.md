@@ -3,7 +3,7 @@ To get started, you need to download the compiled .exe file. After that, you wil
 Here is an example of a hello world program:
 ```
 // This imports the local System.bbc file along with its functions and structures.
-using "https://raw.githubusercontent.com/BBpezsgo/Interpreter/master/CodeFiles/System.bbc";
+using "https://raw.githubusercontent.com/BBpezsgo/Interpreter/master/StandardLibrary/System.bbc";
 
 // Print a message to the console
 PrintLine("Hello world");
