@@ -83,3 +83,63 @@ Man man;
 
 If you try to access a field of a class instance that not initialized, a runtime exception will be thrown (expect when you specify the `--no-nullcheck`).
 
+## External Functions
+
+External functions are functions that does not have a body, because the implementation is outside of the program (ie.: in the interpreter as a predefined function, or in a .dll file).
+
+To import an external function, use the `External` attribute with the external function's name as a parameter:
+```
+[External("stdout")]
+void Print(char data);
+```
+If the return type or parameter types don't match, a compiler exception is thrown.
+
+### Predefined External Functions
+
+> [!NOTE]
+> These external functions are only available in default mode.
+
+- "stdin"
+  > Reads a key from the console. This blocks the code execution until a key is pressed.
+  - Parameters: none
+  - Return type: `char`
+
+- "stdout"
+  > Writes a character to the standard output stream.
+  - Parameters: `char` character
+  - Return value: `void`
+
+- "stderr"
+  > Writes a character to the standard error stream.
+  - Parameters: none
+  - Return value: `void`
+
+- "console-set"
+  > Sets a character on the console.
+  - Parameters: `char` character, `int` x, `int` y
+  - Return value: `void`
+
+- "console-clear"
+  > Clears the console.
+  - Parameters: none
+  - Return value: `void`
+
+- "sleep"
+  > Pauses the code execution for `t` millisecs.
+  - Parameters: `int` t
+  - Return value: `void`
+
+- "sin"
+  > Returns the sine of `v` angle.
+  - Parameters: `float` v
+  - Return value: `float`
+
+- "cos"
+  > Returns the cosine of `v` angle.
+  - Parameters: `float` v
+  - Return value: `float`
+
+### Importing .dll files
+
+The compiler searches for .dll files in the source file directory. You can override this location with the `--basepath` command line argument.
+All `public static` functions are imported, with names defined in the assembly.
