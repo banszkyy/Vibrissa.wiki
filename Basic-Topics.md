@@ -1,13 +1,15 @@
 # Comments
 Anything between `//` and the end of the line is considered a comment and will not be compiled.
 
-You can also use `/*` and `*/` to add a multiline comment.
+You can also use `/*` and `*/` to for multiline comment.
 
 # Built-in Types
-- `int` 32-bit signed integer
-- `float` 32-bit floating point number
-- `byte` 8-bit unsigned integer
-- `char` 16-bit unsigned integer
+| Keyword |  Size  | Signed? |   Kind   |
+|---------|--------|---------|----------|
+| `byte`  | 8 bit  |   No    | Integer  |
+| `char`  | 16 bit |   No    | Integer  |
+| `int`   | 32 bit |   Yes   | Integer  |
+| `float` | 32 bit |   Yes   | Floating |
 
 ## Booleans
 There is no boolean type defined explicitly. Any zero value is interpreted as false, everything else is true.
