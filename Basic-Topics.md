@@ -14,12 +14,13 @@ There is no boolean type defined explicitly. Any zero value is interpreted as fa
 
 # Variables
 
-You can specify a local or global variable as follows:
+You can define a variable like this:
 ```
 int number = 46;
 ```
+> In this example, the variable type is `int`, the name is `number`, and the initial value is `46`.
 
-If no initial value is defined, the default value will be assigned:
+If no initial value is defined, the default value will be assigned (which is zero):
 ```
 int number;
 ```
@@ -76,18 +77,23 @@ for (int iterator; iterator < length; iterator++) {
 ```
 Three statements must be specified after the `for` keyword: variable declaration (executed once before the loop), any statement with a return value (executed every time before the loop, if it evaulates to false, the loop will stops) and any statement (executed every time after the loop).
 
+> [!IMPORTANT]
+> If you compile to brainfuck, use the `break` statement carefully and expect buggy behavior.
+
 # Functions
 
-You can define a function as follows:
+You can define a function like this:
 ```
 // This will return the sum of "a" and "b" parameters.
 int Add(int a, int b) {
   return a + b;
 }
 ```
-If the function will not return anything, use the `void` keyword as a type.
+> In this example, the function type is `int`, the name is `Add`, and it has two parameters of type `int` named `a` and `b`.
 
-If you don't return any value, the return type's default value will be returned.
+If the function returns nothing, use the `void` keyword as the type.
+
+If you specify a type other than `void` and you don't return anything, the return type's default value is returned.
 ```
 int Booleanish(int condition) {
   if (condition) {
@@ -97,10 +103,15 @@ int Booleanish(int condition) {
 }
 ```
 
+> [!IMPORTANT]
+> If you compile to brainfuck, use the `return` statement carefully and expect buggy behavior, especially if return from loops and conditions.
+
 ## Calling functions
 
 You can call a function as follows:
 ```
 int sum = Add(33, 52);
 ```
+> In this example, the `Add` function is called with the parameters `33` and `52`.
+
 If you do not assign the return value to anything or use it in another expression, it is discarded.
