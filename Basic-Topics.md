@@ -42,7 +42,7 @@ Any variable defined at the top level will be available throughout the whole pro
 
 You can use some basic flow controls to create loops and branches.
 
-## Branches
+## Conditional Branches
 ```
 if (condition) {
   // ...
@@ -77,7 +77,7 @@ for (int iterator; iterator < length; iterator++) {
   // ...
 }
 ```
-Three statements must be specified after the `for` keyword: variable declaration (executed once before the loop), any statement with a return value (executed every time before the loop, if it evaulates to false, the loop will stops) and any statement (executed every time after the loop).
+Three statements must be specified after the `for` keyword: variable declaration (executed once before the loop), any statement with a return value (executed every time before the loop, if it evaluates to false, the loop will stops) and any statement (executed every time after the loop).
 
 > [!IMPORTANT]
 > If you compile to brainfuck, use the `break` statement carefully and expect buggy behavior.
