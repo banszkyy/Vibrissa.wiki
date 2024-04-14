@@ -54,16 +54,17 @@ If `--no-debug-info` argument is not specified, instead of numbers you can see f
 
 ## Hotkeys
 
-> The execution count is a number that indicates how many instructions are executed when the `TAB`, `SPACE` or `ENTER` key is pressed.
+> [!NOTE]
+> The execution count is a number that indicates how many instructions are executed when the <kbd>TAB</kbd>, <kbd>SPACE</kbd> or <kbd>ENTER</kbd> key is pressed.
 
-- `TAB` or `SPACE` : It executes the instructions until the code pointer is one more than where it is. This is something like "step over". It also pauses or resumes the execution.
-- `ENTER` : It executes the next instruction. This is something like "step in".
+- <kbd>TAB</kbd> or <kbd>SPACE</kbd> : It executes the instructions until the code pointer is one more than where it is. This is something like "step over". It also pauses or resumes the execution.
+- <kbd>ENTER</kbd> : It executes the next instruction. This is something like "step in".
 
-- `+` : It adds one to the current executing count.
-- `-` : It subtracts one from the current executing count.
+- <kbd>+</kbd> : It adds one to the current executing count.
+- <kbd>-</kbd> : It subtracts one from the current executing count.
 
-- `*` : It sets the current executing count to the maximum possible value. It also pauses the execution.
-- `/` : It resets the current executing count. It also pauses the execution.
+- <kbd>*</kbd> : It sets the current executing count to the maximum possible value. It also pauses the execution.
+- <kbd>/</kbd> : It resets the current executing count. It also pauses the execution.
 
 # Brainfuck
 
