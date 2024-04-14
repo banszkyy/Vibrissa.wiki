@@ -52,6 +52,19 @@ The numbers are code pointers.
 
 If `--no-debug-info` argument is not specified, instead of numbers you can see function declarations.
 
+## Hotkeys
+
+> The execution count is a number that indicates how many instructions are executed when the `TAB`, `SPACE` or `ENTER` key is pressed.
+
+- `TAB` or `SPACE` : It executes the instructions until the code pointer is one more than where it is. This is something like "step over". It also pauses or resumes the execution.
+- `ENTER` : It executes the next instruction. This is something like "step in".
+
+- `+` : It adds one to the current executing count.
+- `-` : It subtracts one from the current executing count.
+
+- `*` : It sets the current executing count to the maximum possible value. It also pauses the execution.
+- `/` : It resets the current executing count. It also pauses the execution.
+
 # Brainfuck
 
 ## Layout
@@ -76,3 +89,5 @@ The statement highlighted in gray is corresponding to the current code pointer.
 ### Output
 This is the standard output of the executing program.
 
+## Hotkeys
+If any key is pressed, the next instruction is executed.
