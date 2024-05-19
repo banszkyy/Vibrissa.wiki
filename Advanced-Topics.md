@@ -15,26 +15,6 @@ You can also call an extension function in a normal way:
 int sum = Add(57, 2);
 ```
 
-## Macros
-
-You can define a macro as follows:
-```
-macro Add(a, b) {
-  return a + b;
-}
-```
-
-And inline it like a normal function:
-```
-int sum = Add(57, 2);
-```
-
-Macros are inlined, which means that anything that can be evaluated at compile time, will be evaluated (expect when the `--dont-optimize` is specified).
-So in the example, the `sum` variable will be initialized with `59` and no addition will be performed at runtime.
-
-> [!NOTE]
-> Please don't write complex macros because I don't think they works perfectly. Thank you.
-
 ## Structs
 
 You can define a struct as follows:
