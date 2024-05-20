@@ -99,3 +99,34 @@ If the return type or parameter types don't match, a compiler exception is throw
 
 The compiler searches for .dll files in the source file directory. You can override this location with the `--basepath` command line argument.
 All `public static` functions are imported, with names defined in the assembly.
+
+## Pointers
+  Yes, there are also pointers. There are two types of pointers depending on where they point: HEAP and stack pointers.
+  In the future I want to combine them so you don't have to worry about what is happening.
+
+### HEAP
+  You can declare a pointer type that points to the HEAP like this:
+  ```
+  int* yeah;
+  ```
+  > This will declare a variable "yeah" that points to an integer located in the HEAP.
+
+  You can also declare a pointer that points to a struct like this:
+  ```
+  struct Vector2
+  {
+	float X;
+	float Y;
+  }
+
+  Vector2* point;
+  ```
+
+  ... and you can access its fields like normally you do:
+  ```
+  float x = point.X;
+  ```
+  If you try to access a field of a zero pointer, depending on the `--no-null-checks` argument a runtime exception will be thrown.
+
+### Stack
+  

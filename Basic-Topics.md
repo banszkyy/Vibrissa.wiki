@@ -38,6 +38,9 @@ Any variable defined in a function will be available in its scope.
 ## Global variables
 Any variable defined at the top level will be available throughout the whole program (including other files).
 
+> [!WARNING]
+> Global variables can do some unexpected stuff
+
 # Flow Control
 
 You can use some basic flow controls to create loops and branches.

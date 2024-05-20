@@ -1,1 +1,1 @@
-Welcome to the BBCode - Interpreter wiki!
+Welcome to the BBLang wiki!

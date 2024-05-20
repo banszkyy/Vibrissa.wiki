@@ -2,17 +2,11 @@
 > Debugging mode **only works on Windows** because it uses the Win32 API.
 
 You can use the `--console-gui` argument to start the interpreter in debugging mode.
-You can debug bytecode and brainfuck programs.
 
 # Bytecode
 
 ## Layout
 The debugger window consists of several panels.
-
-### State
-On the top-left, you can see the state of the interpreter.
-The `IsRunning` will always be `true` so I don't know why I put it there.
-There are also indicators that show what actions the interpreter is currently doing.
 
 ### Console
 This is the standard input and output of the executing program.
