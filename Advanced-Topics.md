@@ -85,16 +85,6 @@ If the return type or parameter types don't match, a compiler exception is throw
   - Parameters: `int` t
   - Return value: `void`
 
-- "sin"
-  > Returns the sine of `v` angle.
-  - Parameters: `float` v
-  - Return value: `float`
-
-- "cos"
-  > Returns the cosine of `v` angle.
-  - Parameters: `float` v
-  - Return value: `float`
-
 ### Importing .dll files
 
 The compiler searches for .dll files in the source file directory. You can override this location with the `--basepath` command line argument.
