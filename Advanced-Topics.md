@@ -70,16 +70,6 @@ If the return type or parameter types don't match, a compiler exception is throw
   - Parameters: none
   - Return value: `void`
 
-- "console-set"
-  > Sets a character on the console.
-  - Parameters: `char` character, `int` x, `int` y
-  - Return value: `void`
-
-- "console-clear"
-  > Clears the console.
-  - Parameters: none
-  - Return value: `void`
-
 - "sleep"
   > Pauses the code execution for `t` millisecs.
   - Parameters: `int` t
