@@ -4,12 +4,15 @@ Anything between `//` and the end of the line is considered a comment and will n
 You can also use `/*` and `*/` to for multiline comment.
 
 # Built-in Types
-| Keyword |  Size  | Signed? |   Kind   |
-|---------|--------|---------|----------|
-| `byte`  | 8 bit  |   No    | Integer  |
-| `char`  | 16 bit |   No    | Integer  |
-| `int`   | 32 bit |   Yes   | Integer  |
-| `float` | 32 bit |   Yes   | Floating |
+| Keyword |  Size  | Signed? |   Kind   |            Note            |
+|---------|--------|---------|----------|----------------------------|
+| `u8`    | 8 bit  |   No    | Integer  |                            |
+| `i8`    | 8 bit  |   Yes   | Integer  |         Not tested         |
+| `u16`   | 16 bit |   No    | Integer  | Used by character literals |
+| `i16`   | 16 bit |   Yes   | Integer  |         Not tested         |
+| `u32`   | 32 bit |   No    | Integer  |         Not tested         |
+| `i32`   | 32 bit |   Yes   | Integer  |                            |
+| `f32`   | 32 bit |   Yes   | Floating |                            |
 
 ## Booleans
 There is no boolean type defined explicitly. Any zero value is interpreted as false, everything else is true.
