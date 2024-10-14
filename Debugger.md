@@ -1,7 +1,7 @@
 > [!CAUTION]
 > Debugging mode **only works on Windows** because it uses the Win32 API.
 
-You can use the `--console-gui` argument to start the interpreter in debugging mode.
+You can use the `--debug` argument to start the interpreter in debugging mode.
 
 # Bytecode
 

@@ -21,13 +21,13 @@ There is no boolean type defined explicitly. Any zero value is interpreted as fa
 
 You can define a variable like this:
 ```
-int number = 46;
+i32 number = 46;
 ```
-> In this example, the variable type is `int`, the name is `number`, and the initial value is `46`.
+> In this example, the variable type is `i32`, the name is `number`, and the initial value is `46`.
 
 If no initial value is defined, the default value will be assigned (which is zero):
 ```
-int number;
+i32 number;
 ```
 
 You can use the `var` keyword to specify the type of a variable based on its initial value:
@@ -79,7 +79,7 @@ while (condition) {
 
 ### For loop
 ```
-for (int iterator; iterator < length; iterator++) {
+for (i32 iterator; iterator < length; iterator++) {
   // ...
 }
 ```
@@ -93,17 +93,17 @@ Three statements must be specified after the `for` keyword: variable declaration
 You can define a function like this:
 ```
 // This will return the sum of "a" and "b" parameters.
-int Add(int a, int b) {
+i32 Add(i32 a, i32 b) {
   return a + b;
 }
 ```
-> In this example, the function type is `int`, the name is `Add`, and it has two parameters of type `int` named `a` and `b`.
+> In this example, the function type is `i32`, the name is `Add`, and it has two parameters of type `i32` named `a` and `b`.
 
 If the function returns nothing, use the `void` keyword as the type.
 
 If you specify a type other than `void` and you don't return anything, the return type's default value is returned.
 ```
-int Booleanish(int condition) {
+i32 Booleanish(i32 condition) {
   if (condition) {
     return 1;
   }
@@ -118,7 +118,7 @@ int Booleanish(int condition) {
 
 You can call a function as follows:
 ```
-int sum = Add(33, 52);
+i32 sum = Add(33, 52);
 ```
 > In this example, the `Add` function is called with the parameters `33` and `52`.
 

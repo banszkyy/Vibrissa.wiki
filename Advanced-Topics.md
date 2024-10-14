@@ -2,17 +2,17 @@
 
 You can define an extension function as follows:
 ```
-int Add(this int a, int b) {
+i32 Add(this i32 a, i32 b) {
   return a + b;
 }
 ```
 If the first parameter defined with the `this` modifier, the function can be called like this:
 ```
-int sum = 57.Add(2);
+i32 sum = 57.Add(2);
 ```
 You can also call an extension function in a normal way:
 ```
-int sum = Add(57, 2);
+i32 sum = Add(57, 2);
 ```
 
 ## Structs
@@ -21,8 +21,8 @@ You can define a struct as follows:
 ```
 struct Point
 {
-  int x;
-  int y;
+  i32 x;
+  i32 y;
 }
 ```
 
@@ -46,7 +46,7 @@ External functions are functions that does not have a body, because the implemen
 To import an external function, use the `External` attribute with the external function's name as a parameter:
 ```
 [External("stdout")]
-void Print(char data);
+void Print(u16 data);
 ```
 If the return type or parameter types don't match, a compiler exception is thrown.
 
@@ -58,45 +58,97 @@ If the return type or parameter types don't match, a compiler exception is throw
 - "stdin"
   > Reads a key from the console. This blocks the code execution until a key is pressed.
   - Parameters: none
-  - Return type: `char`
+  - Return type: `u16`
+  > Corresponding .NET function:
+  > ```cs
+  > return (char)System.Console.In.Read();
+  > ```
 
 - "stdout"
   > Writes a character to the standard output stream.
-  - Parameters: `char` character
+  - Parameters: `u16` character
   - Return value: `void`
-
-- "stderr"
-  > Writes a character to the standard error stream.
-  - Parameters: none
-  - Return value: `void`
+  > Corresponding .NET function:
+  > ```cs
+  > System.Console.Out.Write(character);
+  > ```
 
 - "sleep"
-  > Pauses the code execution for `t` millisecs.
-  - Parameters: `int` t
+  > Pauses the code execution for `t` milliseconds.
+  - Parameters: `i32` t
   - Return value: `void`
 
-### Importing .dll files
+- "utc-time"
+  > Returns the elapsed milliseconds since midnight in UTC time.
+  - Parameters: none
+  - Return value: `i32`
+  > Corresponding .NET function:
+  > ```cs
+  > return (int)DateTime.UtcNow.TimeOfDay.TotalMilliseconds;
+  > ```
 
-The compiler searches for .dll files in the source file directory. You can override this location with the `--basepath` command line argument.
-All `public static` functions are imported, with names defined in the assembly.
+- "local-time"
+  > Returns the elapsed milliseconds since midnight in local time
+  - Parameters: none
+  - Return value: `i32`
+  > Corresponding .NET function:
+  > ```cs
+  > return (int)DateTime.Now.TimeOfDay.TotalMilliseconds;
+  > ```
+
+- "utc-date-day"
+  > Returns the current day of year in UTC time
+  - Parameters: none
+  - Return value: `i32`
+  > Corresponding .NET function:
+  > ```cs
+  > return (int)DateTime.UtcNow.DayOfYear;
+  > ```
+
+- "local-date-day"
+  > Returns the current day of year in local time
+  - Parameters: none
+  - Return value: `i32`
+  > Corresponding .NET function:
+  > ```cs
+  > return (int)DateTime.Now.DayOfYear;
+  > ```
+
+- "utc-date-year"
+  > Returns the current year in UTC time
+  - Parameters: none
+  - Return value: `i32`
+  > Corresponding .NET function:
+  > ```cs
+  > return (int)DateTime.UtcNow.Year;
+  > ```
+
+- "local-date-year"
+  > Returns the current year in local time
+  - Parameters: none
+  - Return value: `i32`
+  > Corresponding .NET function:
+  > ```cs
+  > return (int)DateTime.Now.Year;
+  > ```
 
 ## Pointers
-  Yes, there are also pointers. There are two types of pointers depending on where they point: HEAP and stack pointers.
-  In the future I want to combine them so you don't have to worry about what is happening.
-
-### HEAP
-  You can declare a pointer type that points to the HEAP like this:
+  Yeah there are also pointers.
+  > [!NOTE]
+  > Pointers technically aint supported in brainfuck, but you can still pass a variable as a reference to a function anyway.
+  
+  You can declare a pointer type like this:
   ```
-  int* yeah;
+  i32* yeah;
   ```
-  > This will declare a variable "yeah" that points to an integer located in the HEAP.
+  > This will declare a variable "yeah" that points to a 32 bit signed integer.
 
   You can also declare a pointer that points to a struct like this:
   ```
   struct Vector2
   {
-	float X;
-	float Y;
+	  f32 X;
+	  f32 Y;
   }
 
   Vector2* point;
@@ -104,9 +156,14 @@ All `public static` functions are imported, with names defined in the assembly.
 
   ... and you can access its fields like normally you do:
   ```
-  float x = point.X;
+  f32 x = point.X;
   ```
-  If you try to access a field of a zero pointer, depending on the `--no-null-checks` argument a runtime exception will be thrown.
 
-### Stack
-  
+  > [!NOTE]
+  > If you try to access a field of a zero pointer, depending on the `--no-nullcheck` argument a runtime exception will be thrown.
+
+  You can set the value where the pointer points to like this:
+  *yeah = 44;
+
+  > [!NOTE]
+  > I want to make a better syntax for field dereferencing, because what if the field is a pointer type and you want to set the pointer's value or the value where the pointer points to? Idk man, I will implement it when I feel like to.
