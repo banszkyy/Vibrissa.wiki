@@ -101,13 +101,13 @@ i32 Add(i32 a, i32 b) {
 
 If the function returns nothing, use the `void` keyword as the type.
 
-If you specify a type other than `void` and you don't return anything, the return type's default value is returned.
+If you specify a type other than `void` and you don't return anything, thats will be some undefined behavior for you.
 ```
 i32 Booleanish(i32 condition) {
   if (condition) {
     return 1;
   }
-  // If the "condition" is false, it will return 0
+  // If the "condition" is false, it will return some random stuff.
 }
 ```
 

@@ -163,7 +163,9 @@ If the return type or parameter types don't match, a compiler exception is throw
   > If you try to access a field of a zero pointer, depending on the `--no-nullcheck` argument a runtime exception will be thrown.
 
   You can set the value where the pointer points to like this:
+  ```
   *yeah = 44;
+  ```
 
   > [!NOTE]
   > I want to make a better syntax for field dereferencing, because what if the field is a pointer type and you want to set the pointer's value or the value where the pointer points to? Idk man, I will implement it when I feel like to.
