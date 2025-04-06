@@ -41,9 +41,6 @@ Any variable defined in a function will be available in its scope.
 ## Global variables
 Any variable defined at the top level will be available throughout the whole program (including other files).
 
-> [!WARNING]
-> Global variables can do some unexpected stuff
-
 # Flow Control
 
 You can use some basic flow controls to create loops and branches.
@@ -112,7 +109,7 @@ i32 Booleanish(i32 condition) {
 ```
 
 > [!IMPORTANT]
-> If you compile to brainfuck, use the `return` statement carefully and expect buggy behavior, especially if return from loops and conditions.
+> If you compile to brainfuck, use the `return` statement carefully and expect buggy behavior, especially if returning from loops or conditions.
 
 ## Calling functions
 
@@ -122,4 +119,4 @@ i32 sum = Add(33, 52);
 ```
 > In this example, the `Add` function is called with the parameters `33` and `52`.
 
-If you do not assign the return value to anything or use it in another expression, it is discarded.
+If you do not assign the return value to anything or use it in another expression, it will be discarded.
