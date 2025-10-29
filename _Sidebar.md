@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/wiki/BBpezsgo/Interpreter/assets/wiki-banner.png)
 - [Getting Started](https://github.com/BBpezsgo/Interpreter/wiki/Getting-Started)
 - [Expected Features](https://github.com/BBpezsgo/Interpreter/wiki/Expected-Features)
 - [Types](https://github.com/BBpezsgo/Interpreter/wiki/Types)
