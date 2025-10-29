@@ -1,0 +1,5 @@
+- [Getting Started](https://github.com/BBpezsgo/Interpreter/wiki/Getting-Started)
+- [Expected Features](https://github.com/BBpezsgo/Interpreter/wiki/Expected-Features)
+- [Types](https://github.com/BBpezsgo/Interpreter/wiki/Types)
+- [Other Features](https://github.com/BBpezsgo/Interpreter/wiki/Other-Features)
+- [Extra Features](https://github.com/BBpezsgo/Interpreter/wiki/Extra-Features)
