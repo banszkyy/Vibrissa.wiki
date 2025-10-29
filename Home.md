@@ -1,7 +1,7 @@
-# BBLang Wiki
+![](https://raw.githubusercontent.com/wiki/BBpezsgo/Interpreter/assets/banner.png)
 
-***
+# BBLang Wikipedia
 
-- [Getting Started](/BBpezsgo/Interpreter/wiki/Getting-Started)
-- [Basic Topics](/BBpezsgo/Interpreter/wiki/Basic-Topics)
-- [Advanced Topics](/BBpezsgo/Interpreter/wiki/Advanced-Topics)
+A not so simple statically typed, C++ based, interpreted language that can also generate Brainfuck and MSIL code, because why not.
+
+Here you can read more about it's syntax and features.
