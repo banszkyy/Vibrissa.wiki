@@ -7,7 +7,7 @@ Some features that are exists in some languages.
 You can define an extension function as follows:
 
 ```cs
-i32 Add(this i32 a, i32 b) {
+i32 add(this i32 a, i32 b) {
   return a + b;
 }
 ```
@@ -15,13 +15,13 @@ i32 Add(this i32 a, i32 b) {
 If the first parameter defined with the `this` modifier, the function can be called like this:
 
 ```cs
-i32 sum = 57.Add(2);
+i32 sum = 57.add(2);
 ```
 
 You can also call an extension function in a normal way:
 
 ```cs
-i32 sum = Add(57, 2);
+i32 sum = add(57, 2);
 ```
 
 ## `new` statement

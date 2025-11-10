@@ -30,7 +30,7 @@ void main()
 If you define a parameter with the `temp` keyword, **sometimes** it can be used to automatically deallocate the value.
 
 ```cs
-void Print(temp u16[]* text)
+void print(temp u16[]* text)
 {
   // Stuff ...
 }
@@ -47,7 +47,7 @@ To import an external function, use the `External` attribute with the external f
 
 ```cs
 [External("stdout")]
-void Print(u16 data);
+void print(u16 data);
 ```
 
 If the return type or parameter types don't match, a compiler error will be made.

@@ -9,7 +9,7 @@ Here is an example of a hello world program:
 using "https://raw.githubusercontent.com/BBpezsgo/Interpreter/master/StandardLibrary/System.Console.bbc";
 
 // Print a message to the console
-PrintLine("Hello world");
+printline("Hello world");
 ```
 
 The `using` statement loads another file and imports all the data structures and functions where the `export` keyword is defined. You can also import files from the internet, the compiler will download the file from the specified url.

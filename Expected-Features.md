@@ -114,19 +114,19 @@ You can define a function like this:
 
 ```cs
 // This will return the sum of "a" and "b" parameters.
-i32 Add(i32 a, i32 b) {
+i32 add(i32 a, i32 b) {
   return a + b;
 }
 ```
 
-> In this example, the function type is `i32`, the name is `Add`, and it has two parameters of type `i32` named `a` and `b`.
+> In this example, the function type is `i32`, the name is `add`, and it has two parameters of type `i32` named `a` and `b`.
 
 If the function returns nothing, use the `void` keyword as the type.
 
 If you specify a type other than `void` and you don't return anything, thats will be some undefined behavior for you.
 
 ```cs
-i32 Something() {
+i32 something() {
   // You don't have to return anything, but idk what it will result in.
 }
 
@@ -140,10 +140,10 @@ i32 Something() {
 You can call a function as follows:
 
 ```cs
-i32 sum = Add(33, 52);
+i32 sum = add(33, 52);
 ```
 
-> In this example, the `Add` function is called with the parameters `33` and `52`.
+> In this example, the `add` function is called with the parameters `33` and `52`.
 
 If you don't assign the return value to anything or use it in another expression, it will be discarded.
 
