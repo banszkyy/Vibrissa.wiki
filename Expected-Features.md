@@ -71,15 +71,12 @@ if (condition) {
 ```cs
 if (condition) {
   // ...
-} elseif (condition) {
+} else if (condition) {
   // ...
 } else {
   // ...
 }
 ```
-
-> [!CAUTION]
-> There is no `else if` keyword but `elseif`. I will fix this when I feel like it.
 
 ### Loops
 
