@@ -118,9 +118,9 @@ I will explain it when I feel like to.
 
 Read more:
 
-- [Constructors](https://github.com/BBpezsgo/Interpreter/wiki/Advanced-Topics#constructors)
-- [Destructors](https://github.com/BBpezsgo/Interpreter/wiki/Advanced-Topics#destructors)
-- [Indexers](https://github.com/BBpezsgo/Interpreter/wiki/Advanced-Topics#index-getters--setters)
+- [Constructors](https://github.com/BBpezsgo/BBLang/wiki/Advanced-Topics#constructors)
+- [Destructors](https://github.com/BBpezsgo/BBLang/wiki/Advanced-Topics#destructors)
+- [Indexers](https://github.com/BBpezsgo/BBLang/wiki/Advanced-Topics#index-getters--setters)
 
 ## Aliases
 
