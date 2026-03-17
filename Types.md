@@ -60,6 +60,23 @@ You can set the value where the pointer points to like this:
 > [!NOTE]
 > I want to make a better syntax for field dereferencing, because what if the field is a pointer type and you want to set the pointer's value or the value where the pointer points to? Idk man, I will implement it when I feel like to.
 
+### Function pointers
+
+The general syntax for a function pointer is `return_type(param1_type, param2_type, ...)`.
+
+For example, the following function:
+```cs
+void func(int a, float b) { ... }
+```
+will have the following type:
+```cs
+void(int, float)
+```
+
+#### Function pointers with captured closures
+
+[Read more here](https://github.com/BBpezsgo/BBLang/wiki/Expected-Features#closures--lambda-functions)
+
 ## Arrays
 
 You can define array types like this:

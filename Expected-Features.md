@@ -10,7 +10,7 @@ You can also use `/*` and `*/` to for multiline comment.
 
 ## Type System
 
-[Read more here](https://github.com/BBpezsgo/BBLang/wiki/Types).
+[Read more here](https://github.com/BBpezsgo/BBLang/wiki/Types)
 
 ## Variables
 
