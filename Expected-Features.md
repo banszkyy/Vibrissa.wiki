@@ -54,7 +54,7 @@ You can define constants with the `const` keyword:
 const var number = 42;
 ```
 
-You can also define local and global constants, and export them, just like with variables.
+You can also define local and global constants, or export them, just like with variables.
 
 ## Flow Control
 
@@ -144,6 +144,37 @@ i32 sum = add(33, 52);
 
 If you don't assign the return value to anything or use it in another expression, it will be discarded.
 
-### Generics
+### Closures & lambda functions
+
+You can define a lambda function with the `=>` operator like so:
+
+```cs
+@int(int, int) func = (int a, int b) => {
+  return a + b;
+};
+```
+
+> This will define an anonymous function that has two integer parameters, and returns an integer.
+
+You can also capture locals form outside of the lambda's body:
+
+```cs
+int x = 0;
+@int(int) func = (int v) => {
+  return v + x;
+};
+```
+
+#### Why put the `@`?
+
+There are two kind of function pointers: ones with a captured closure, and ones without it.
+
+You can mark function pointers with closures with the `@` type modifiers.
+
+Note that any function pointer without a closure can be implicitly converted into that has one, but not in the other way around.
+
+Also note that if you take the address of a function, you will get a "raw" function pointer, without a closure. Also, if you define a lambda function, and you use the `var` keyword, the compiler will automatically decide if it's a "raw" function type or one with a closure.
+
+## Generics
 
 I will explain it when I feel like to.
