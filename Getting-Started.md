@@ -6,7 +6,7 @@ Here is an example of a hello world program:
 
 ```cs
 // This imports the System.Console.bbc file along with its functions and structures.
-using "https://raw.githubusercontent.com/BBpezsgo/BBLang/master/StandardLibrary/System.Console.bbc";
+using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.Console.bbc";
 
 // Print a message to the console
 printline("Hello world");

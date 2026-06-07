@@ -10,7 +10,7 @@ You can also use `/*` and `*/` to for multiline comment.
 
 ## Type System
 
-[Read more here](https://github.com/BBpezsgo/BBLang/wiki/Types)
+[Read more here](https://github.com/banszkyy/BBLang/wiki/Types)
 
 ## Variables
 
@@ -22,7 +22,7 @@ i32 number = 46;
 
 > In this example, the variable type is `i32`, the name is `number`, and the initial value is `46`.
 
-If no initial value is defined, the default value will be assigned (which is zero):
+If no initial value is defined, the value will be undefined:
 
 ```cs
 i32 number;
@@ -95,12 +95,10 @@ while (condition) {
 #### For loop
 
 ```cs
-for (i32 i; i < length; i++) {
+for (var i = 0; i < length; i++) {
   // ...
 }
 ```
-
-Three statements must be specified after the `for` keyword: variable declaration (executed once before the loop), any statement with a return value (executed every time before the loop, if it evaluates to false, the loop will stops) and any statement (executed every time after the loop).
 
 > [!IMPORTANT]
 > If you compile to brainfuck, use the `break` statement carefully and expect buggy behavior.
@@ -173,7 +171,7 @@ You can mark function pointers with closures with the `@` type modifiers.
 
 Note that any function pointer without a closure can be implicitly converted into that has one, but not in the other way around.
 
-Also note that if you take the address of a function, you will get a "raw" function pointer, without a closure. Also, if you define a lambda function, and you use the `var` keyword, the compiler will automatically decide if it's a "raw" function type or one with a closure.
+Also note that if you take the address of a function, you will get a "raw" function pointer, without a closure. Also, if you define a lambda function, and you use the `var` keyword, the compiler will automatically decide if it's a "raw" function type or one with a closure, depending if it captured anything or not.
 
 ## Generics
 

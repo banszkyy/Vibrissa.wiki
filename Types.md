@@ -75,7 +75,7 @@ void(int, float)
 
 #### Function pointers with captured closures
 
-[Read more here](https://github.com/BBpezsgo/BBLang/wiki/Expected-Features#closures--lambda-functions)
+[Read more here](https://github.com/banszkyy/BBLang/wiki/Expected-Features#closures--lambda-functions)
 
 ## Arrays
 
@@ -135,9 +135,9 @@ I will explain it when I feel like to.
 
 Read more:
 
-- [Constructors](https://github.com/BBpezsgo/BBLang/wiki/Advanced-Topics#constructors)
-- [Destructors](https://github.com/BBpezsgo/BBLang/wiki/Advanced-Topics#destructors)
-- [Indexers](https://github.com/BBpezsgo/BBLang/wiki/Advanced-Topics#index-getters--setters)
+- [Constructors](https://github.com/banszkyy/BBLang/wiki/Advanced-Topics#constructors)
+- [Destructors](https://github.com/banszkyy/BBLang/wiki/Advanced-Topics#destructors)
+- [Indexers](https://github.com/banszkyy/BBLang/wiki/Advanced-Topics#index-getters--setters)
 
 ## Aliases
 
