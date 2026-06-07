@@ -24,41 +24,6 @@ You can also call an extension function in a normal way:
 i32 sum = add(57, 2);
 ```
 
-## `new` statement
-
-You can use the `new` keyword to initialize a value.
-This is used for structs and arrays.
-
-```cs
-// Creates a new struct Point and initializes it to zeroes
-Point point = new Point;
-```
-
-You can also use the `new` keyword to allocate memory on the heap:
-
-```cs
-// This will allocate a new struct Point on the heap
-Point* point = new Point*;
-// This will allocate an integer on the heap
-i32* value = new i32*;
-// This will allocate 5 bytes on the heap
-u8[]* value = new u8[5]*;
-```
-
-## `delete` statement
-
-You can use the `delete` keyword to deallocate a value from the heap.
-
-```cs
-// Allocate an integer on the heap
-i32* value = new i32*;
-
-// Deallocate the integer from the heap
-delete value;
-```
-
-If there is a constructor defined for the type, that will be called before deallocating the object.
-
 ## Constructors
 
 You can define a constructor for a struct like this:
