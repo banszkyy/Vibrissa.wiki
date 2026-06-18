@@ -146,16 +146,28 @@ struct List
 }
 ```
 
-And use it like this:
+```cs
+List list1 = new List;
+list1[4] = 7; // Calls indexer_set
+int v = list1[4]; // Calls indexer_get
+```
+
+If the `indexer_get` returns a reference, you don't need to define an `indexer_set` function, since the compiler can use the `indexer_get` for that:
 
 ```cs
-// This is on the stack
-List list1 = new List;
-list1[4] = 7;
-int v = list1[4];
+struct List
+{
+  i32[]* _ptr;
 
-// This is on the heap
-List* list2 = new List*;
-list2[4] = 7;
-int v = list2[4];
+  i32& indexer_get(i32 index)
+  {
+    return &this._ptr[index];
+  }
+}
 ```
+
+```cs
+List list1 = new List;
+list1[4] = 7; // Calls indexer_get and dereferences the reference
+```
+

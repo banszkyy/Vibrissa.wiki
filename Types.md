@@ -154,3 +154,33 @@ And you can use the alias name like any other type:
 int number;
 string text;
 ```
+
+## Enums
+
+Enums are just a container of constants. I might implement better features in the future.
+
+```cs
+enum Cat : i32
+{
+  Meow = 0,
+  Mrrow = 1,
+  Nyah = 2,
+  Mnau = 3,
+}
+```
+
+If you don't assign values to the members, the compiler will try to guess values for each of them:
+
+```cs
+enum Cat : i32
+{
+  Meow, // Has the value 0
+  Mrrow, // Has the value 1
+  Nyah, // Has the value 2
+  Mnau, // Has the value 3
+}
+```
+
+```cs
+Cat cat = Cat.Meow;
+```
