@@ -133,12 +133,6 @@ point.y = 81;
 
 I will explain it when I feel like to.
 
-Read more:
-
-- [Constructors](https://github.com/banszkyy/BBLang/wiki/Other-Features#constructors)
-- [Destructors](https://github.com/banszkyy/BBLang/wiki/Other-Features#destructors)
-- [Indexers](https://github.com/banszkyy/BBLang/wiki/Other-Features#index-getters--setters)
-
 ## Aliases
 
 You can alias any type with a name like this:
