@@ -116,7 +116,7 @@ struct List
 {
   i32[]* _ptr;
 
-  destructor()
+  delete()
   {
     delete this._ptr;
   }

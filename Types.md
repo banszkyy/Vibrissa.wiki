@@ -129,6 +129,12 @@ point.x = 37; // Set the "x" field to 37
 point.y = 81;
 ```
 
+Read more:
+
+- [Constructors](https://github.com/banszkyy/BBLang/wiki/Other-Features#constructors)
+- [Destructors](https://github.com/banszkyy/BBLang/wiki/Other-Features#destructors)
+- [Indexers](https://github.com/banszkyy/BBLang/wiki/Other-Features#index-getters--setters)
+
 ### Generics
 
 I will explain it when I feel like to.
