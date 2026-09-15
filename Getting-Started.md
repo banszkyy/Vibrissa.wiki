@@ -1,6 +1,6 @@
 # Getting started
 
-To get started, you need to download the compiled executable. After that, you will need some source code to compile.
+To get started, you need to download the compiled executable. After that you can write some code and execute it.
 
 Here is an example of a hello world program:
 
