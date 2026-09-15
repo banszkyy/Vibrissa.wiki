@@ -1,6 +1,6 @@
 # Getting started
 
-First, download the compiled executable from the Releases tab, or build it yourself.
+First, download the compiled executable from the [Releases](https://github.com/banszkyy/BBLang/releases/latest) tab, or build it yourself.
 
 Then you can start writing your BBL programs.
 Here is an example of a hello world program:
