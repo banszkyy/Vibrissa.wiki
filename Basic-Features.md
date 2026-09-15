@@ -176,3 +176,45 @@ Also note that if you take the address of a function, you will get a "raw" funct
 ## Generics
 
 I will explain it when I feel like to.
+
+## Imports
+
+You can import other BBL files using the `using` keyword.
+
+```cs
+using "./System.bbc";
+
+printline("meow");
+```
+
+> This will import the `System.bbc` file along with all the file it imports, recursively, all the way down.
+
+If you're importing a local file, you can leave some stuff out from the path:
+
+```cs
+using "./System"; // If no extension is defined and the specified file doesn't exists, ".bbc" will automatically be added.
+```
+
+```cs
+using "System"; // It searches in the current script's directory by default.
+```
+
+```cs
+using System; // If you only use a-zA-Z0-9_. characters, you don't need "".
+```
+
+In the command line arguments you can define a "base directory". This is an extra directory the compiler will search in, in addition to the current script's directory.
+
+> [!NOTE]
+> Circular dependencies are handled by the compiler
+
+You can also import files from the internet using HTTPS:
+
+```
+using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.bbc";
+```
+
+> [!WARNING]
+> This will download the file every time you compile the source code.
+
+The `using` keyword is very versatile: It generally uses URI, so a custom environment can extend it's capabilities with custom URI schemas, which allows the compiler to import files from in-memory filesystem, ssh, ftp, or over a custom protocol.
