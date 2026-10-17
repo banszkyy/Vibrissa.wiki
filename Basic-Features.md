@@ -10,7 +10,7 @@ You can also use `/*` and `*/` to for multiline comment.
 
 ## Type System
 
-[Read more here](https://github.com/banszkyy/BBLang/wiki/Types)
+[Read more here](https://github.com/banszkyy/Vibrissa/wiki/Types)
 
 ## Variables
 
@@ -211,7 +211,7 @@ In the command line arguments you can define a "base directory". This is an extr
 You can also import files from the internet using HTTPS:
 
 ```
-using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.vi";
+using "https://raw.githubusercontent.com/banszkyy/Vibrissa/master/StandardLibrary/System.vi";
 ```
 
 > [!WARNING]

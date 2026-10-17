@@ -2,7 +2,7 @@
 
 It's an unmanaged language, so the GC will not slow down / complicate your program. Instead, manual allocations and dellocations will complicate you code. You're welcome.
 
-The memory allocation is implemented in the standard library, in [System.Memory.vi](https://github.com/banszkyy/BBLang/blob/master/StandardLibrary/System.Memory.vi).
+The memory allocation is implemented in the standard library, in [System.Memory.vi](https://github.com/banszkyy/Vibrissa/blob/master/StandardLibrary/System.Memory.vi).
 
 ## `new` pointer expression
 
@@ -32,7 +32,7 @@ You can deallocate any allocated object with the `delete` statement like this:
 ```cs
 delete value;
 ```
-> This will deallocate `value` using the provided heap implementation. [read more](https://github.com/banszkyy/BBLang/wiki/Memory-Management#attributes)
+> This will deallocate `value` using the provided heap implementation. [read more](https://github.com/banszkyy/Vibrissa/wiki/Memory-Management#attributes)
 
 Optionally this will also call the destructor defined in the value type (makes sense for struct types).
 

@@ -75,7 +75,7 @@ void(int, float)
 
 #### Function pointers with captured closures
 
-[Read more here](https://github.com/banszkyy/BBLang/wiki/Basic-Features#closures--lambda-functions)
+[Read more here](https://github.com/banszkyy/Vibrissa/wiki/Basic-Features#closures--lambda-functions)
 
 ## Arrays
 
@@ -131,9 +131,9 @@ point.y = 81;
 
 Read more:
 
-- [Constructors](https://github.com/banszkyy/BBLang/wiki/Other-Features#constructors)
-- [Destructors](https://github.com/banszkyy/BBLang/wiki/Other-Features#destructors)
-- [Indexers](https://github.com/banszkyy/BBLang/wiki/Other-Features#index-getters--setters)
+- [Constructors](https://github.com/banszkyy/Vibrissa/wiki/Other-Features#constructors)
+- [Destructors](https://github.com/banszkyy/Vibrissa/wiki/Other-Features#destructors)
+- [Indexers](https://github.com/banszkyy/Vibrissa/wiki/Other-Features#index-getters--setters)
 
 ### Generics
 
