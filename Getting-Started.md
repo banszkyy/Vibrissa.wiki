@@ -2,15 +2,15 @@
 
 First, download the compiled executable from the [Releases](https://github.com/banszkyy/BBLang/releases/latest) tab, or build it yourself.
 
-Then you can start writing your BBL programs.
+Then you can start writing your Vibrissa programs.
 Here is an example of a hello world program:
 
 ```cs
-// This imports the System.Console.bbc file
-using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.Console.bbc";
+// This imports the System.Console.vi file
+using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.Console.vi";
 
 // Print a message to the console
 printline("Hello world");
 ```
 
-To run the code, run the downloaded executable file with the BBL program's path as the argument.
+To run the code, run the downloaded executable file with the Vibrissa program's path as the argument.

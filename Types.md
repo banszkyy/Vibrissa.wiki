@@ -102,7 +102,7 @@ int *buffer;
 buffer[3] = 7;
 ```
 
-However in this language, this is not allowed since you can only index an array. You can convert the code above into BBL:
+However in this language, this is not allowed since you can only index an array. You can convert the code above into Vibrissa:
 
 ```cs
 int[]* buffer;

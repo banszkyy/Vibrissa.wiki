@@ -2,7 +2,7 @@
 
 It's an unmanaged language, so the GC will not slow down / complicate your program. Instead, manual allocations and dellocations will complicate you code. You're welcome.
 
-The memory allocation is implemented in the standard library, in [System.Memory.bbc](https://github.com/banszkyy/BBLang/blob/master/StandardLibrary/System.Memory.bbc).
+The memory allocation is implemented in the standard library, in [System.Memory.vi](https://github.com/banszkyy/BBLang/blob/master/StandardLibrary/System.Memory.vi).
 
 ## `new` pointer expression
 

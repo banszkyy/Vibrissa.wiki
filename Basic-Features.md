@@ -179,20 +179,20 @@ I will explain it when I feel like to.
 
 ## Imports
 
-You can import other BBL files using the `using` keyword.
+You can import other Vibrissa files using the `using` keyword.
 
 ```cs
-using "./System.bbc";
+using "./System.vi";
 
 printline("meow");
 ```
 
-> This will import the `System.bbc` file along with all the file it imports, recursively, all the way down.
+> This will import the `System.vi` file along with all the file it imports, recursively, all the way down.
 
 If you're importing a local file, you can leave some stuff out from the path:
 
 ```cs
-using "./System"; // If no extension is defined and the specified file doesn't exists, ".bbc" will automatically be added.
+using "./System"; // If no extension is defined and the specified file doesn't exists, ".vi" will automatically be added.
 ```
 
 ```cs
@@ -211,7 +211,7 @@ In the command line arguments you can define a "base directory". This is an extr
 You can also import files from the internet using HTTPS:
 
 ```
-using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.bbc";
+using "https://raw.githubusercontent.com/banszkyy/BBLang/master/StandardLibrary/System.vi";
 ```
 
 > [!WARNING]
