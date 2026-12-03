@@ -11,6 +11,7 @@ You can allocate any value on the heap by using the following syntax:
 ```cs
 i32* value = new i32*;
 ```
+
 > This allocates a value of type `i32` on the heap, initialized to zero.
 
 Normally, the `new` expression would just initialize the object with zeroes (makes sense for struct types), but if you "create a new pointer", it'll allocate the object on the heap, and will initialize it with zeroes.
@@ -21,6 +22,7 @@ You can also allocate arrays with it:
 i32 length = 69;
 i32[]* values = new i32[length]*;
 ```
+
 > This allocates 69 sequential `i32` values on the heap, initialized to zero.
 
 If you don't specify the length with a constant value, the size of the allocated memory block will be calculated at runtime.
@@ -32,6 +34,7 @@ You can deallocate any allocated object with the `delete` statement like this:
 ```cs
 delete value;
 ```
+
 > This will deallocate `value` using the provided heap implementation. [read more](https://github.com/banszkyy/Vibrissa/wiki/Memory-Management#attributes)
 
 Optionally this will also call the destructor defined in the value type (makes sense for struct types).

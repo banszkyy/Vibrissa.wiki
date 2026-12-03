@@ -1,6 +1,6 @@
 # Getting started
 
-First, download the compiled executable from the [Releases](https://github.com/banszkyy/Vibrissa/releases/latest) tab, or build it yourself.
+First, download the compiled executable from the [Releases](https://github.com/banszkyy/Vibrissa/releases/latest) tab, or [build it yourself](https://github.com/banszkyy/Vibrissa#building).
 
 Then you can start writing your Vibrissa programs.
 Here is an example of a hello world program:
@@ -13,4 +13,4 @@ using "https://raw.githubusercontent.com/banszkyy/Vibrissa/master/StandardLibrar
 printline("Hello world");
 ```
 
-To run the code, run the downloaded executable file with the Vibrissa program's path as the argument.
+To run the code, run the downloaded executable file with the Vibrissa program's path as the argument. [read more](../CLI)

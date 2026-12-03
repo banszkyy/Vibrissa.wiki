@@ -20,7 +20,7 @@
 
 > [!NOTE]
 > **Heap size in Brainfuck:**
-> 
+>
 > - If you specify zero the heap will not be initialized and wherever you try to access it, it will not compile.
 > - The heap size cannot be larger than 126, sorry 🤷‍♀️
 

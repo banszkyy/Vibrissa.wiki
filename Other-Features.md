@@ -112,5 +112,5 @@ struct List
 
 ```cs
 List list1 = new List;
-list1[4] = 7; // Calls indexer_get and dereferences the reference
+list1[4] = 7; // Calls indexer_get
 ```

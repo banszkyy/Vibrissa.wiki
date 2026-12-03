@@ -1,16 +1,19 @@
 # Types
 
-## Built-in Types
+## Integers
 
-| Keyword |  Size  | Signed? |   Kind   |
-|---------|--------|---------|----------|
-| `u8`    | 8 bit  |   No    | Integer  |
-| `i8`    | 8 bit  |   Yes   | Integer  |
-| `u16`   | 16 bit |   No    | Integer  |
-| `i16`   | 16 bit |   Yes   | Integer  |
-| `u32`   | 32 bit |   No    | Integer  |
-| `i32`   | 32 bit |   Yes   | Integer  |
-| `f32`   | 32 bit |   Yes   | Floating |
+| Keyword |  Size  | Signed? |
+|---------|--------|---------|
+| `u8`    | 8 bit  |   No    |
+| `i8`    | 8 bit  |   Yes   |
+| `u16`   | 16 bit |   No    |
+| `i16`   | 16 bit |   Yes   |
+| `u32`   | 32 bit |   No    |
+| `i32`   | 32 bit |   Yes   |
+
+## Float
+
+It's `f32`.
 
 ### Booleans
 
@@ -20,7 +23,7 @@ There is no boolean type defined explicitly. Any non-zero value is interpreted a
 
 Yeah there are also pointers.
 > [!NOTE]
-> Pointers technically aint supported in brainfuck, but you can still pass a variable as a reference to a function anyway.
+> In Brainfuck pointers are very limited - you cannot take the address of a value on the stack, except when you pass it to a function.
 
 You can declare a pointer type like this:
 
@@ -65,10 +68,13 @@ You can set the value where the pointer points to like this:
 The general syntax for a function pointer is `return_type(param1_type, param2_type, ...)`.
 
 For example, the following function:
+
 ```cs
 void func(int a, float b) { ... }
 ```
+
 will have the following type:
+
 ```cs
 void(int, float)
 ```
